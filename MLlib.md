@@ -1,6 +1,6 @@
 * AUC计算
 
-任务：计算线上数据cvr的AUC,一条数据为：cvt@0  cvr@0.1  creative_type@1003...
+任务：计算线上数据cvr的AUC,一条数据为：cvt@0    cvr@0.1    creative_type@1003...
 ```scala
 package data_pre
 import org.apache.spark.{SparkConf, SparkContext}
