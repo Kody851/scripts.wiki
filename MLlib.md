@@ -30,7 +30,7 @@ object auc {
                 if(x!=null){ x2=x.split("@")(1)}
                 x2.toDouble
             })
-        (cvr(0),cvt(0))
+        (cvr(0),cvt(0)) //Array[Double]转Double
     })
     // Get evaluation metrics.
     val metrics = new BinaryClassificationMetrics(scoreAndLabels)
