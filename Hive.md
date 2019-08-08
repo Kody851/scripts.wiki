@@ -35,10 +35,10 @@ data = sys.argv[1]
 
 y = np.loadtxt(data)
 
-clk = y[:,0]
-ord = y[:,1]
-ctr = y[:,2]
-cvr = y[:,3]
+clk = y[:,0] #点击label
+ord = y[:,1] #成单label
+ctr = y[:,2] #点击score
+cvr = y[:,3] #成单score
 
 print ("CVR2_AUC is",roc_auc_score(ord, cvr))
 print ("CTR_AUC is",roc_auc_score(clk, ctr))
