@@ -5,6 +5,7 @@ output_file="/home/homework/chenkun/script/result.txt"
 dt='20190808'
 sql="
     set mapreduce.job.queuename=ad;
+    set mapreduce.job.name=qyq;
     set hive.auto.convert.join=false;
     set hive.exec.mode.local.auto=false;
     set hive.map.aggr=true;
