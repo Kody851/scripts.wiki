@@ -94,3 +94,11 @@ with tf.Session(graph=tf.Graph()) as sess:
         graph = tf.get_default_graph()
         p=graph.get_tensor_by_name('head/predictions/logistic:0')
 ```
+将saved_model.pb和variables合并成一个pb文件：
+```shell
+freeze_graph \
+    --input_saved_model_dir=1565576676 \
+    --output_node_names
+=head/predictions/logistic,head/predictions/ExpandDims,add,head/predictions/probabilities,head/predictions/class_string_lookup_Lookup \
+    --output_graph=1565576676_merge.pb
+```
