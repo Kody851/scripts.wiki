@@ -2,7 +2,7 @@
 
 **模型文件**:tensorflow使用tf.saved_model将模型保存为PB格式，进行线上部署。保存的文件包括saved_model.pb和variables文件夹两部分。
 
-**任务**:
+**任务**:![](https://github.com/Kody851/scripts/blob/master/picture/68F976F8-DDB0-4f70-ABC6-78125E7FB69F.png)
 
 
 文章结构：第一部分为实现CVR预测值校准的步骤和代码；第二部分为PB模型保存、重载、修改的坑；第三部分为graph_def修改node的方法。
