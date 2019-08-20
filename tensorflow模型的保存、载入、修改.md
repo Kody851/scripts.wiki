@@ -247,3 +247,4 @@ for variable_name in all_variables:
     print(variable_name,reader.get_tensor(variable_name))
     print(variable_name)
 ```
+
