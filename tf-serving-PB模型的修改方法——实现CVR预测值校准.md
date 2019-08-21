@@ -124,8 +124,9 @@ builder.save()
 import tensorflow as tf
 import sys
  
-neg_sample_weight = float(sys.argv[1]) #负样本加权系数
-export_path = sys.argv[2] #原始模型文件路径
+
+export_path = sys.argv[1] #原始模型文件路径
+neg_sample_weight = float(sys.argv[2]) #负样本加权系数
 saved_model_cli_show = sys.argv[3] #原始模型文件的tensor_info文件
 new_model_path = sys.argv[4] #新模型保存路径
 #object_tensor='head/predictions/logistic'
@@ -161,7 +162,7 @@ def find_inputs_and_outputs(saved_model_cli_show):
 def main():
     with tf.Session(graph=tf.Graph()) as sess:
         #加载saved_model
-       tf.saved_model.loader.load(sess, ['serve'], export_path)
+        tf.saved_model.loader.load(sess, ['serve'], export_path)
         graph = tf.get_default_graph()
         #获取目标Tensor
         p=graph.get_tensor_by_name('head/predictions/logistic:0')
