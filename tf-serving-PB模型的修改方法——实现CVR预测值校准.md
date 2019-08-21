@@ -262,7 +262,8 @@ GraphDef中Node的操作比Graph中Tensor的操作更加方便。
 可能有别的方法，目前没有发现。  
 参考：[TensorFlow PB模型修改实录](https://zhuanlan.zhihu.com/p/66016233)  
 [Replacing a node in a frozen Tensorflow model](https://stackoverflow.com/questions/47379766/replacing-a-node-in-a-frozen-tensorflow-model/53077609#53077609)    
-[Tensorflow: create tf.NodeDef() and set attributes](https://stackoverflow.com/questions/56325746/tensorflow-create-tf-nodedef-and-set-attributes)  
+[Tensorflow: create tf.NodeDef() and set attributes](https://stackoverflow.com/questions/56325746/tensorflow-create-tf-nodedef-and-set-attributes)    
+[Tensorflow框架实现中的“三”种图](https://zhuanlan.zhihu.com/p/31308381) (重要！)
 ## 3、checkpoint文件的修改
 
 载入checkpoint，也可实现对Graph添加Tensor的操作，但要修改输出节点仍然需要修改PB文件。  
