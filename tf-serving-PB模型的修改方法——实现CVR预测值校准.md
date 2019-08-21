@@ -259,8 +259,8 @@ GraphDef中Node的操作比Graph中Tensor的操作更加方便。
 
 但是，GraphDef中并没有保存variable的信息，通过GraphDef保存的PB模型不能使用。
 
-可能有别的方法，目前没有发现。
-
+可能有别的方法，目前没有发现。  
+参考：[TensorFlow PB模型修改实录](https://zhuanlan.zhihu.com/p/66016233)
 ## 3、checkpoint文件的修改
 
 载入checkpoint，也可实现对Graph添加Tensor的操作，但要修改输出节点仍然需要修改PB文件。  
