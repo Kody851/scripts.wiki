@@ -247,4 +247,4 @@ for variable_name in all_variables:
     print(variable_name,reader.get_tensor(variable_name))
     print(variable_name)
 ```
-
+### [tensorflow模型保存、加载之变量重命名](https://blog.csdn.net/cxx654/article/details/88927962)
