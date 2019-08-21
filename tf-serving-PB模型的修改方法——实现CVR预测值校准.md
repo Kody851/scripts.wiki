@@ -126,9 +126,9 @@ import sys
  
 
 export_path = sys.argv[1] #原始模型文件路径
-neg_sample_weight = float(sys.argv[2]) #负样本加权系数
-saved_model_cli_show = sys.argv[3] #原始模型文件的tensor_info文件
-new_model_path = sys.argv[4] #新模型保存路径
+saved_model_cli_show = sys.argv[2] #原始模型文件的tensor_info文件
+new_model_path = sys.argv[3] #新模型保存路径
+neg_sample_weight = float(sys.argv[4]) #负样本加权系数
 #object_tensor='head/predictions/logistic'
  
 def find_inputs_and_outputs(saved_model_cli_show):
