@@ -241,6 +241,18 @@ with tf.Session(graph=tf.Graph()) as sess:
             nn = new_model.node.add()
             nn.CopyFrom(n)#简单复制
 ```
+```
+NodeDef举例：
+name: "head/predictions/logistic"
+op: "Sigmoid"
+input: "add"
+attr {
+  key: "T"
+  value {
+    type: DT_FLOAT
+  }
+}
+```
 以上，新的GraphDef中，Node "logistic"进行了改名，Operation从"Sigmoid"改成了"Tanh"。其他Node和原GraphDef一样。
 
 GraphDef中Node的操作比Graph中Tensor的操作更加方便。
