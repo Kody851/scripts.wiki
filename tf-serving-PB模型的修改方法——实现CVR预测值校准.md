@@ -260,7 +260,9 @@ GraphDef中Node的操作比Graph中Tensor的操作更加方便。
 但是，GraphDef中并没有保存variable的信息，通过GraphDef保存的PB模型不能使用。
 
 可能有别的方法，目前没有发现。  
-参考：[TensorFlow PB模型修改实录](https://zhuanlan.zhihu.com/p/66016233)
+参考：[TensorFlow PB模型修改实录](https://zhuanlan.zhihu.com/p/66016233)  
+[Replacing a node in a frozen Tensorflow model](https://stackoverflow.com/questions/47379766/replacing-a-node-in-a-frozen-tensorflow-model/53077609#53077609)    
+[Tensorflow: create tf.NodeDef() and set attributes](https://stackoverflow.com/questions/56325746/tensorflow-create-tf-nodedef-and-set-attributes)  
 ## 3、checkpoint文件的修改
 
 载入checkpoint，也可实现对Graph添加Tensor的操作，但要修改输出节点仍然需要修改PB文件。  
@@ -275,3 +277,4 @@ with tf.Session() as sess:
     #保存新的模型ckpt文件
     tf.train.Saver().save(sess,checkpoint_path+"/model.ckpt")
 ```
+参考：[tensorflow--使用freeze_graph.py将ckpt转为pb文件](https://blog.csdn.net/yjl9122/article/details/78341689)  
